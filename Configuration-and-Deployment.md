@@ -20,4 +20,4 @@ All other infrastructure can be created using `terraform apply`.
 
 ## Test
 
-The `make test` command will publish a message with an open bucket to the SNS topic. This should result in a Slack notification.
+The `make test` command will publish a message with an open bucket to the SNS topic. This should result in a Slack notification. Before running, change the topic ARN to your SNS topic.
